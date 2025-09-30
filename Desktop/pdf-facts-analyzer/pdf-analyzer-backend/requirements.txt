@@ -1,0 +1,12 @@
+FastAPI for the API server
+fastapi
+uvicorn
+
+PDF processing (extracting text and character offsets)
+pypdf
+
+Utility for creating files from FastAPI's UploadFile
+python-multipart
+
+Required for serving files or templates (standard dependency for most web apps)
+Jinja2
